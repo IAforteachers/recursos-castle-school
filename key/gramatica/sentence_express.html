@@ -1,0 +1,410 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#1e48cc"><title>Sentence Express · A2 Key for Schools | Castle School</title><style>
+*{box-sizing:border-box}body{--ink:#122950;--blue:#1c4bdd;--tint:#edf3ff;--muted:#52647e;--border:#dae3f0;color:var(--ink);font:16px/1.53 "Avenir Next","Segoe UI",system-ui,sans-serif;background:#f5f8fd;margin:0}button,textarea{font:inherit;color:inherit}button{border:none;background:none;cursor:pointer;padding:0;line-height:1.35;font-weight:690;transition:background .16s,box-shadow .16s,transform .15s}button:focus-visible,summary:focus-visible{outline:3px solid #ee8b29;outline-offset:3px}button:disabled{cursor:default}h1,h2,h3,p{margin:0}h1,h2,h3{letter-spacing:-.04em;line-height:1.2}h2{font-size:clamp(23px,2.4vw,27px)}h3{font-size:20px}svg{vertical-align:middle;flex-shrink:0;pointer-events:none}header{background:white;border-bottom:1px solid var(--border)}nav,main,footer{width:min(1140px,92%);margin:auto}nav,.brand,.row,.flex,.btn,.top,.link,.badge,.select,.tile,.mark,.back,.option,.station,.num{display:flex;align-items:center;gap:10px}nav,.row{justify-content:space-between}nav{height:78px}.brand{gap:12px;text-align:left}.brand img{width:50px;border-radius:12px}.brand b{font-size:20px;letter-spacing:-.7px;font-weight:820}.brand small{display:block;color:var(--muted);font-size:13px;font-weight:570;margin-top:1px}.top{font-size:14px;padding:10px 15px;border:1px solid var(--border);border-radius:24px;gap:8px}.top:hover,.secondary:hover,.select:hover,.link:hover{background:#e8effe;color:var(--blue)}.top:last-child{padding:9px;border:none}.ring{background:conic-gradient(var(--blue) var(--progress),#e2e8f4 0);height:21px;width:21px;display:grid;place-items:center;border-radius:50%}.ring:after{content:'';width:13px;height:13px;border-radius:50%;background:white}main{padding-top:24px;min-height:77vh;outline:none}footer{margin:32px auto 23px;color:var(--muted);text-align:center;font-size:13px}#art{display:none}.hero{background:linear-gradient(104deg,#d2eaff,#c8e8fd 53%,#b5e3ff);padding:30px 3.6%;border-radius:25px;position:relative;overflow:hidden;isolation:isolate}.train{position:absolute;height:auto;min-height:0;width:52%;bottom:-12px;right:0;z-index:-1;mask-image:linear-gradient(to right,transparent,#000 17%);overflow:visible}.over{font-weight:820;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:#2049b7}.hero .over{display:flex;align-items:center;gap:10px}.hero .over:before{content:'';width:20px;height:4px;background:#f04d53;border-radius:12px}.hero h1{font-size:clamp(36px,4.52vw,59px);letter-spacing:-.063em;font-weight:870;margin:5px 0 7px}.hero h1 span{color:var(--blue)}.hero p{font-size:17px;font-weight:510;margin-bottom:21px}.btn{display:inline-flex;justify-content:center;min-height:47px;font-size:15px;gap:12px;padding:12px 21px;border-radius:13px;color:white;background:var(--blue);box-shadow:0 3px 0 #1239ae}.btn:hover:not(:disabled){background:#123bbd;transform:translateY(-1px)}.btn.secondary{background:var(--tint);box-shadow:none;color:var(--blue)}.btn.secondary:hover{background:#dce7ff}.hero small{font-weight:650;margin-left:6px;color:#294a77;font-size:14px}.section{margin:25px 0 14px;align-items:baseline}.meta,.sub{font-size:14px;color:var(--muted);font-weight:550}.map{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));position:relative;margin:0 0 21px;gap:8px;isolation:isolate}.map:before{content:'';position:absolute;inset:23px 7% auto;height:5px;border-block:2px solid #c5d2e9;background:repeating-linear-gradient(90deg,transparent 0 7px,#c5d2e9 7px 10px);z-index:-1}.station{flex-direction:column;justify-content:start;padding:5px 0;font-size:14px;gap:7px;letter-spacing:-.2px;color:#415574}.num{width:44px;height:44px;background:white;justify-content:center;border-radius:50%;border:2px solid #c9d6ec;font-size:16px;box-shadow:0 0 0 4px #f5f8fd}.station.active,.station:hover{color:var(--blue)}.station.active .num,.station:hover .num{background:var(--blue);border-color:#1842c1;color:white;box-shadow:0 0 0 4px #dce7ff}.station.done:not(.active) .num{background:#e1faf0;color:#087654;border-color:#94d9bf}.columns{display:grid;grid-template-columns:1fr 1.06fr;gap:20px}.panel{padding:26px 28px;border-radius:21px;box-shadow:0 3px 7px #1c3e7d04;border:1px solid var(--border);background:white;min-width:0}.panel h2{margin:5px 0}.option{width:100%;border:1px solid var(--border);margin-top:12px;padding:12px 13px;border-radius:14px;text-align:left;gap:13px;font-size:16px}.option:hover{border-color:#92ace4;background:#f7faff;transform:translateY(-1px)}.option small{display:block;font-size:13px;margin-top:2px;color:var(--muted);font-weight:530}.option>svg{margin-left:auto;color:var(--blue)}.mark{font-size:22px;width:40px;height:40px;font-weight:760;justify-content:center;border-radius:12px;flex-shrink:0}.color0{background:#dff7eb;color:#087353}.color1{background:#ffeaec;color:#bf3541}.color2{background:#e2edff;color:#204dc8}.color3{background:#fff0d3;color:#93540f}.badge{display:inline-flex;gap:7px;font-size:14px;border-radius:10px;padding:6px 11px;font-weight:720}.badge b{font-size:18px;line-height:1}.pick{display:flex;flex-wrap:wrap;gap:5px}.select{background:#f1f5fb;color:var(--muted);padding:9px 13px;border-radius:10px;font-size:14px;justify-content:center}.select.on{background:#1b45c5;color:white}.demo .row{margin-bottom:13px}.demo p,.explain p,.desc{color:#425778;margin-top:10px}.demo .compare{margin-top:17px}.compare .sub{font-weight:650}.compare{border-top:1px solid #edf1f8;padding-top:12px;margin:12px 0 0}.bits{display:flex;gap:5px;flex-wrap:wrap;margin-top:10px;align-items:center}.piece{border-radius:10px;padding:8px 11px;font-size:17px;display:inline-flex;flex-direction:column;text-align:center;line-height:1.35;align-items:center;font-weight:710}.piece small{font-weight:620;font-size:12px;margin:3px 0 0}.piece.s{background:#e2efff;color:#1847b1}.piece.a,.piece.m,.piece.e,.piece.n{background:#ffe5e8;color:#ad283e}.piece.i,.piece.b,.piece.p,.piece.v{background:#dbf4ea;color:#096348}.piece.d,.piece.t,.piece.l{background:#fff0d0;color:#854c10}.piece.w{background:#ece6ff;color:#6038b1}.demo .piece{font-size:16px;padding:7px 10px}.demo .compare .bits{margin-top:6px}.wrap{max-width:825px;margin:auto}.back,.link{font-size:14px;color:#37557d;padding:7px 3px;gap:7px;border-radius:8px}.link{color:var(--blue);padding:8px}.back:hover{color:var(--blue)}.wrap>.row{margin-bottom:12px}.wrap h1{font-size:clamp(25px,3vw,34px);margin:7px 0 10px}.wrap .panel{padding:clamp(20px,4vw,34px)}.tip{padding:14px 17px;border-radius:14px;background:#eff5ff;color:#244689;margin:18px 0 0;font-size:15px}.actions{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:22px;flex-wrap:wrap}.explain .sub{margin-top:16px;font-weight:700;color:#415474}.explain .pick{margin-top:14px}.explain .bits{margin-top:6px}.explain .piece{min-width:76px}.track{display:flex;gap:6px;margin:15px 0 25px}.track span{height:8px;border-radius:7px;background:#e6edf8;flex:1}.track .current{background:var(--blue)}.track .yes{background:#22aa82}.track .no{background:#f6af3f}.task .row{flex-wrap:wrap}.task h2{margin-top:14px}.answer,.pool{display:flex;align-items:center;flex-wrap:wrap;gap:9px;min-height:65px}.answer{border:2px dashed #adc2e8;border-radius:15px;padding:15px;background:#f5f8ff;min-height:87px;margin:16px 0 10px}.pool{margin:3px 0 15px}.tile{background:white;border:1.5px solid #bccde8;box-shadow:0 3px 0 #d9e3f4;min-height:49px;padding:9px 14px;border-radius:11px;font-size:18px;line-height:1.25;justify-content:center;cursor:grab}.tile:hover:not(:disabled){background:#edf4ff;border-color:#3a67e7}.answer .tile{color:#1844bd;background:#e5edff;border-color:#7e9ef3;box-shadow:0 3px 0 #c4d6ff}.answer .mis{color:#a44112;background:#ffeddc;border-color:#f2955b;box-shadow:0 3px 0 #ffd1b9}.pool .tile:disabled{opacity:.33;box-shadow:none}.tile.overdrop{outline:3px solid #fdbd33}.end{font-size:22px;color:#7187ac}.answer .meta{flex:1}.inputcue{border-radius:14px;padding:17px;background:#edf3ff;color:#173c99;font-weight:700;font-size:clamp(18px,3vw,22px);margin:19px 0 14px}.inputcue i{font-style:normal;color:#8095c7;margin:0 3px}textarea{resize:vertical;min-height:83px;border:1.5px solid #abc1e3;border-radius:12px;padding:15px;font-size:18px;width:100%;outline:none;display:block}textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px #d8e6ff}.feedback{background:#fff4db;color:#774717;border-radius:15px;padding:16px 18px;margin:16px 0 0;overflow-wrap:anywhere}.feedback.ok{background:#e5f8f0;color:#0b5b43}.feedback p{margin-top:5px}.feedback strong{font-size:18px}.feedback .model{font-size:19px;font-weight:720;line-height:1.45}.feedback .bits .piece{border:1px solid #fff}.error{color:#a93923;font-size:15px}.error:not(:empty){margin-top:12px}.tools{gap:7px;flex-wrap:wrap}.tools button:disabled{color:#8294b0;background:none}.tools .link{padding:6px 4px}.numbers{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}.numbers div{padding:14px 5px;text-align:center;color:#385381;font-size:14px;background:var(--tint);border-radius:14px;font-weight:610}.numbers b{display:block;font-size:27px;color:var(--blue)}.line{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid #dfe7f3;align-items:center;gap:8px}.line button{text-align:left}.line span{white-space:nowrap;color:#566984;font-size:14px}.danger{color:#b02a3a}dialog{border:0;border-radius:20px;color:inherit;width:min(93%,740px);padding:27px;max-height:90dvh}dialog::backdrop{background:#10244888}dialog .x{padding:9px}dialog ol{padding-left:22px}dialog li,dialog p{margin-top:12px}summary{cursor:pointer;color:var(--blue);font-weight:650}details{margin-top:18px}.small{font-size:14px;color:var(--muted);margin-top:14px}button[hidden]{display:none}
+@media(min-width:981px) and (max-width:1150px){.train{bottom:-2px}}@media(max-width:980px){.hero p{max-width:48%}.hero small{display:none}.train{width:59%;right:-6%;min-height:0;bottom:-1%}.columns{grid-template-columns:1fr 1fr}.panel{padding:20px}.demo .row{flex-wrap:wrap}.option{padding:11px 9px;gap:9px;font-size:15px}.station{font-size:13px}.piece,.demo .piece{font-size:15px;padding:6px 8px}}
+@media(max-width:760px){.columns{grid-template-columns:1fr;gap:14px}.map{display:flex;flex-wrap:wrap;gap:7px}.map:before{display:none}.station{flex-direction:row;background:white;border:1px solid #d3def1;border-radius:11px;padding:6px 9px 6px 6px;gap:6px;font-size:13px;text-align:left}.station .num,.station.active .num,.station:hover .num{width:24px;height:24px;border:0;background:#e9f0fd;box-shadow:none;font-size:12px;color:#2146c3}.station.active{background:#204bd6;color:white;border-color:#204bd6}.train{width:66%;right:-15%}.hero h1{font-size:35px}.hero p{font-size:15px}.meta,.sub{font-size:13px}.demo .row{gap:6px}.option{padding:10px 12px}.task .actions{margin-top:18px}.tile{font-size:17px}.hero{padding:23px 19px}.section{margin:19px 0 12px}}
+@media(max-width:560px){nav{height:66px}.brand{gap:7px}.brand img{width:41px}.brand b{font-size:16px}.brand small{font-size:11px}.top{font-size:12px;padding:8px;gap:6px}.top:last-child{padding:5px}.ring{width:17px;height:17px}.ring:after{width:11px;height:11px}nav>.flex{gap:2px}main{padding-top:16px}.hero{border-radius:21px;padding:19px 16px 22px}.hero h1{font-size:clamp(27px,8.4vw,42px);margin-top:5px}.hero p{max-width:68%;font-size:14px;margin-bottom:19px;line-height:1.4}.hero .btn{font-size:14px;min-height:42px;padding:10px 15px}.train{width:75%;right:-19%;bottom:-1%;mask-image:linear-gradient(to right,transparent 0,black 21%)}.over{font-size:10px;letter-spacing:1.15px}.section .meta{font-size:12px}.section h2{font-size:21px}.map{gap:6px;margin-bottom:14px}.station{font-size:12px;flex:1 1 43%;padding:7px}.station:last-child{flex-grow:1}.panel,.wrap .panel,dialog{padding:18px 15px}.select{font-size:13px;padding:9px}.wrap>.row{margin-bottom:8px}.back{font-size:13px}.explain p,.desc,.feedback,.demo p{font-size:15px}.explain .piece{min-width:0}.piece small{font-size:11px}.actions{gap:11px}.actions .btn{flex-grow:1}.btn{font-size:14px;padding:11px 14px}.answer{padding:10px;min-height:76px}.tile{font-size:16px;padding:9px 11px;min-height:45px}.task .row{gap:5px}.pool,.answer{gap:8px}.task h2{font-size:22px}.track{margin:13px 0 19px}.tools .link{font-size:13px}.numbers div{font-size:12px}.line span{font-size:13px}.badge{font-size:13px}.hero .over{font-size:10px}.feedback{padding:14px}.piece,.demo .piece{font-size:15px;padding:6px 8px}}
+@media(max-width:395px){.hero p{max-width:64%}.train{width:75%;right:-19%}.section .meta{display:none}.top{font-size:11px}.brand b{font-size:15px}.brand small{font-size:10px}.brand img{width:35px}.wrap>.row .meta{font-size:11px}.station{font-size:11px}.select{font-size:12px}.hero .btn{padding:9px 12px}}
+@media(prefers-reduced-motion:no-preference){.answer .tile:last-of-type{animation:appear .18s ease-out}@keyframes appear{from{transform:translateY(5px);opacity:.7}to{transform:none;opacity:1}}}
+</style></head>
+<body><header><nav><button class="brand" onclick="home()" aria-label="Castle School, inicio"><img alt="" src="data:image/jpeg;base64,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"><span><b>Castle School</b><small>A2 Key for Schools</small></span></button><div class="flex"><button class="top" onclick="progress()"><span class="ring"></span>Mi progreso</button><button class="top" id="help" aria-label="Ayuda" onclick="help()"></button></div></nav></header>
+<main id="app" tabindex="-1"></main><footer id="foot"></footer><dialog id="modal"></dialog>
+<template id="art"><svg class="train" viewBox="0 0 640 300" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+<g id="tree"><path d="M0 0V-45" stroke="#286566" stroke-width="5"/><path d="M-21 -12 -9 -34H-17L-7 -50H-13L0 -79 13 -50H7L17 -34H9L21 -12Z" fill="#227e71"/><path d="M0 -79 13 -50H7L17 -34H9L21 -12H0Z" fill="#14685f"/></g>
+<g id="cloud" fill="white"><path d="M0 0a19 19 0 0 1 21-19 28 28 0 0 1 55 4A20 20 0 0 1 104 0Z"/></g>
+<g id="wheel" stroke="#122959"><circle r="23" fill="#172953"/><circle r="17" stroke="white" fill="#3757a1" stroke-width="3"/><circle r="7" stroke-width="3" fill="#ffdb75"/></g>
+<g id="window"><rect width="30" height="34" y="0" rx="6" fill="#132e59"/><path d="M4 29V8Q4 4 9 4H26L9 29Z" fill="#7aceff"/><path d="M9 29 26 4V20L19 29Z" fill="#cbeeff"/></g>
+<g id="coach" stroke="#122959" stroke-width="4" stroke-linejoin="round"><rect x="-15" y="-6" width="182" height="9" rx="3" fill="#ffbd4d"/><path d="M3 -80H149V0H3Z" fill="currentColor"/><rect x="-2" y="-91" width="156" height="16" rx="8" fill="#163567"/><path d="M6 -68H146M6 -18H146" stroke="#fff" stroke-width="4" opacity=".8"/><g stroke="none"><use href="#window" x="14" y="-61"/><use href="#window" x="61" y="-61"/><use href="#window" x="108" y="-61"/></g><path d="M5 -4H146" stroke-width="7" opacity=".19"/><use href="#wheel" x="32" y="7" transform="translate(7 1)scale(.78)"/><use href="#wheel" x="149" y="7" transform="translate(7 1)scale(.78)"/></g>
+</defs>
+<circle cx="479" cy="68" r="44" fill="#ffd04f"/><use href="#cloud" x="514" y="83"/><use href="#cloud" transform="translate(62 68)scale(.75)"/>
+<path d="M0 223Q109 193 204 128L277 74Q295 59 314 77L400 145 464 111Q480 100 495 114L640 164V300H0" fill="#abcfee"/>
+<path d="m244 99 40-30q10-6 21 1l42 35-33-7-10 11-22-17-10 11Z" fill="#f3fbff"/>
+<path d="M0 222Q111 219 193 154T380 177Q479 219 571 137L640 97V300H0" fill="#80cdb5"/>
+<path d="M0 246Q90 187 239 223T640 168V301H0" fill="#38a889"/>
+<use href="#tree" transform="translate(60 228)scale(.86)"/><use href="#tree" x="91" y="241"/><use href="#tree" transform="translate(580 214)scale(1.05)"/><use href="#tree" transform="translate(621 205)scale(1.45)"/><use href="#tree" transform="translate(460 197)scale(.86)"/>
+<path d="M10 250H640V304H10Z" fill="#166e68"/>
+<path d="M0 258H640" stroke="#143360" stroke-width="12"/><path d="M0 250H640" stroke="#e8f4ff" stroke-width="5"/><path d="M0 260H640" stroke="#a2c2d5" stroke-dasharray="14 12" stroke-width="5"/>
+<use href="#coach" x="504" y="225" color="#ffbb37"/><use href="#coach" x="337" y="225" color="#ef4b54"/>
+<g stroke="#112c58" stroke-width="4.5" stroke-linejoin="round">
+<path d="M111 205L78 240H152L160 205Z" fill="#ffac35"/><path d="M115 212L98 234M129 212L119 234" stroke-width="4"/>
+<rect x="97" y="197" width="233" height="23" rx="6" fill="#ee4753"/>
+<path d="M132 164L126 120H162L156 164Z" fill="#17386e"/><rect x="119" y="111" width="50" height="15" rx="6" fill="#f84551"/>
+<rect x="189" y="126" width="32" height="45" rx="16" fill="#ffbc3d"/>
+<rect x="109" y="147" width="169" height="53" rx="19" fill="#275bf1"/>
+<path d="M139 151V196M180 151V196M222 151V196" stroke="#132b5a" stroke-width="6"/><path d="M139 151V196M180 151V196M222 151V196" stroke="#ffe494" stroke-width="3"/>
+<rect x="101" y="152" width="24" height="43" rx="9" fill="#163668"/><circle cx="104" cy="172" r="13" fill="#ffd754"/><circle cx="102" cy="170" r="6" fill="#fff9d6" stroke="none"/>
+<path d="M239 111H320V199H239Z" fill="#295bea"/><rect x="228" y="98" width="104" height="19" rx="8" fill="#ff4e58"/>
+<rect x="254" y="127" width="50" height="39" rx="7" fill="#9ae2ff"/><path d="M257 152L279 130H293L260 163H257ZM279 163L301 141V150L288 163Z" stroke="none" fill="#eaffff"/><path d="M248 176H311" stroke="#ffda60" stroke-width="5"/>
+<use href="#wheel" x="137" y="223"/><use href="#wheel" x="196" y="223"/><use href="#wheel" transform="translate(278 213)scale(1.42)"/><path d="M137 223H196L278 213" stroke-width="11"/><path d="M137 223H196L278 213" stroke="#f8c56d" stroke-width="5"/>
+</g>
+<g fill="#fff"><circle cx="145" cy="94" r="11"/><circle cx="165" cy="72" r="16"/><circle cx="194" cy="50" r="22"/><circle cx="221" cy="44" r="30"/><circle cx="251" cy="48" r="21"/><circle cx="278" cy="41" r="12"/></g>
+<path d="M355 48q8-2 14 6 6-10 16-10M380 72q8-2 13 5 5-9 13-9" stroke="#27528a" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M0 289Q126 267 249 304M371 306Q504 256 644 280V308" fill="#1e9380"/>
+<path d="M477 298Q524 262 569 280Q608 253 653 281V311Z" fill="#13615a"/>
+</svg>
+</template><script>
+const topics=['Present simple','Present continuous','Past simple','Was & were','Can','Could','Wh- questions'];
+const subjectNames=['Rutinas','Acciones en curso','Acciones pasadas','Estados en pasado','Habilidades de ahora','Habilidades de antes','Preguntas con una pista'];
+const kinds=['Afirmativa','Negativa','Interrogativa'];
+const letters=['+','−','?'];
+const bank=[
+`she|play|plays|tennis|after school
+they|eat|eat|lunch|at school
+Max|go|goes|to the park|on Fridays
+we|watch|watch|films|at weekends
+my sister|read|reads|comics|at night
+you|do|do|your homework|after lunch
+Tom|have|has|breakfast|at seven
+my friends|play|play|chess|on Mondays
+he|study|studies|English|every day
+the children|ride|ride|their bikes|on Sundays`,
+`she|read|reading|a book|now
+they|play|playing|football|in the park
+Leo|make|making|a sandwich|in the kitchen
+we|watch|watching|a film|now
+the dog|sleep|sleeping|on the sofa|
+you|write|writing|an email|right now
+my brother|ride|riding|his bike|in the garden
+the girls|swim|swimming|in the pool|
+he|take|taking|photos|at the beach
+my parents|cook|cooking|dinner|at the moment`,
+`she|have|had|breakfast|yesterday
+they|visit|visited|the museum|last Saturday
+Ben|go|went|to the cinema|last night
+we|see|saw|a dolphin|yesterday
+my sister|buy|bought|a book|last week
+you|watch|watched|the match|on Sunday
+he|eat|ate|a sandwich|after school
+our friends|play|played|tennis|yesterday
+Eva|take|took|the bus|this morning
+the children|find|found|a ball|in the park`,
+`she|be|was|at home|yesterday
+they|be|were|tired|last night
+Oliver|be|was|at the library|on Friday
+we|be|were|happy|after the match
+the film|be|was|funny|last night
+you|be|were|at school|yesterday
+the weather|be|was|sunny|last weekend
+my friends|be|were|in London|last summer
+he|be|was|hungry|after school
+the shops|be|were|open|on Sunday`,
+`she|play||the guitar|
+they|speak||English|
+Leo|ride||a bike|
+we|make||pancakes|
+my sister|swim||very well|
+you|read||this map|
+he|play||chess|
+my friends|sing||in English|
+Sophie|draw||animals|
+the children|count||to a hundred|`,
+`she|swim||at six|
+they|play||chess|at eight
+Max|read||books|at five
+we|ride||our bikes|at seven
+my sister|count||to ten|at four
+you|write||your name|at five
+he|speak||English|at six
+the boys|play||football|at seven
+Anna|play||the piano|at eight
+my friends|skate||at nine|`
+].map(s=>s.split('\n').map(r=>r.split('|')));
+const samples=[
+['Mia|walk|walks|to school|every day','we|listen|listen|to music|after class'],
+['he|wash|washing|the car|now','they|dance|dancing|in the garden|'],
+['Sam|eat|ate|pizza|last night','we|go|went|to the beach|yesterday'],
+['Mia|be|was|late|yesterday','the boys|be|were|at the park|on Friday'],
+['Ella|play||the piano|','we|speak||Spanish|'],
+['he|ride||a bike|at five','they|read||at six|']
+].map(a=>a.map(s=>s.split('|')));
+const whRows=[
+['Where','do','you','play','football','dónde','Present simple'],
+['When','does','she','visit','her cousins','cuándo','Present simple'],
+['What','did','they','eat','yesterday','qué','Past simple'],
+['Where','did','Ben','go','last night','adónde','Past simple'],
+['What','is','he','reading','now','qué','Present continuous','read'],
+['Where','are','your friends','playing','','dónde','Present continuous','play'],
+['Why','was','Mia','','late','por qué','Was / were'],
+['Where','were','you','','yesterday','dónde','Was / were'],
+['What','can','Leo','cook','','qué','Can'],
+['What','could','she','do','at five','qué','Could']
+];
+const whSamples=[['Where','does','Tom','live','','dónde','Present simple'],['What','did','you','buy','yesterday','qué','Past simple']];
+const guide=[
+['El sujeto dice quién realiza la acción. Va primero. Después coloca el verbo y lo que completa su significado. Termina con el lugar o el momento. Con he, she o it, el verbo lleva -s o -es.','Pon el sujeto y después don’t o doesn’t. Usa doesn’t con he, she o it. El verbo que sigue vuelve a la forma base, sin -s. Termina con los complementos.','Para preguntar por una rutina, pon Do o Does al principio. Después van el sujeto y el verbo base. Usa Does con he, she o it. Fíjate en cómo desaparece la -s del verbo.'],
+['Empieza por quien hace la acción. Después necesitas dos piezas verbales. Primero va am, is o are y luego la acción terminada en -ing. Añade al final lo que hace, dónde o cuándo.','Después del sujeto, pon am not, isn’t o aren’t. La acción mantiene la terminación -ing. Termina con los complementos.','Mueve am, is o are delante del sujeto. Detrás del sujeto coloca la acción con -ing y los complementos. Aquí no necesitas do ni does.'],
+['Coloca primero el sujeto. El verbo va en pasado. Los regulares suelen acabar en -ed y los irregulares cambian de forma. Después indica qué ocurrió y deja el momento para el final.','Coloca didn’t justo después del sujeto. Como didn’t ya indica pasado, usa el verbo base. Termina con los complementos y la expresión de tiempo.','Empieza por Did, después di quién hizo la acción y usa el verbo base. Did ya expresa el pasado. Deja los complementos y el momento para el final.'],
+['Para decir cómo o dónde estaba alguien, coloca el sujeto y luego was o were. Usa was con I, he, she o it y were con you, we o they. Termina con el estado o el lugar y, si aparece, el momento.','Pon wasn’t o weren’t detrás de la persona o cosa de la que hablas. Después añade cómo o dónde estaba. El verbo be forma la negativa sin didn’t.','Coloca Was o Were delante del sujeto. Después di cómo o dónde estaba y cuándo. Con be no añadas did.'],
+['Empieza por la persona. Coloca can y después la acción en su forma base. El verbo va sin to y sin -s, incluso con he o she. Termina con el complemento.','Pon can’t detrás del sujeto y antes de la acción. El verbo sigue en forma base. Si prefieres la forma larga, escribe cannot en una sola palabra.','Mueve Can al principio. Coloca después el sujeto, el verbo base y el complemento. Can ya sirve para preguntar. No añadas do.'],
+['Para contar lo que alguien sabía hacer, empieza por la persona y coloca could antes de la acción. Usa el verbo base. Al final indica a qué edad sabía hacerlo.','Pon couldn’t detrás del sujeto. Después escribe la acción en forma base y deja la edad al final. No necesitas didn’t.','Pon Could delante de la persona. Después coloca el verbo base y al final la edad. No combines did y could en la misma pregunta.'],
+['Empieza por la palabra que pide el dato que falta. What pregunta qué, Where dónde, When cuándo y Why por qué. Sigue con la pregunta de sí o no. Pon el auxiliar, be o el modal delante del sujeto. Termina con la acción y los demás datos.']
+];
+const tips=[
+'Con she, have cambia a has y go a goes. Después de does o doesn’t recuperan have y go.',
+'Usa is con una persona o cosa y are con you, we, they o varias personas. Recuerda que con I usamos am.',
+'Compara went con did … go y didn’t go. Solo una pieza marca el pasado.',
+'Was y were ya son el verbo de estas frases. Pueden ir directamente delante del sujeto.',
+'Can es igual para todas las personas. Piensa en can play, incluso con he o she.',
+'At five significa «a los cinco años» en estas frases. La habilidad pertenece al pasado.',
+'Si preguntas con did, usa el verbo base. Si preguntas por algo que ocurre ahora, conserva el verbo con -ing.'
+];
+const role={s:'Sujeto',a:'Auxiliar',v:'Verbo',b:'Verbo base',i:'Verbo en -ing',p:'Pasado',d:'Complemento',t:'Cuándo',l:'Dónde',m:'Modal',e:'Verbo be',w:'Pregunta',n:'Negación'};
+const info={s:'quién o qué',a:'ayuda al verbo',v:'la acción',b:'sin conjugar',i:'acción en curso',p:'acción pasada',d:'qué o cómo',t:'momento o edad',l:'lugar',m:'habilidad',e:'ser o estar',w:'el dato que falta',n:'forma negativa'};
+const tie=(key,val)=>({key,val});
+const cap=s=>s[0].toUpperCase()+s.slice(1);
+const part=x=>/^(at (six|seven|eight|five|four|nine|the moment|night)|after |on (Friday|Monday|Sunday)|last |every |this morning|now|right now|yesterday|at weekend)/.test(x)?'t':/^(at |in |to (the |school)|on the sofa)/.test(x)?'l':'d';
+function make(t,r,k){
+ let bits=[],cue='',topic=topics[t],base='',verb='',single=false;
+ if(t===6){
+ const [wh,aux,sub,action,end,es,tag,root]=r;
+ k=2;topic=tag;
+ const be=/^(was|were)$/.test(aux),modal=/^(can|could)$/.test(aux),cont=/^(is|are)$/.test(aux);
+ bits=[tie('w',wh.toLowerCase()),tie(be?'e':modal?'m':'a',aux),tie('s',sub)];
+ if(action)bits.push(tie(cont?'i':'b',action));
+ if(end)bits.push(tie(part(end),end));
+ cue=[wh,sub,be?'be':root||action,end].filter(Boolean).join(' / ');
+ base=root||action||'be';verb=action;
+ }else{
+ const [s,b,f,obj,last]=r;single=!['they','we','you','my friends','our friends','the children','the girls','my parents','the boys','the shops'].includes(s);
+ const subj=tie('s',s),modal=t===4?'can':'could',aux=[single?'does':'do',single?'is':'are','did',f,modal,modal][t];
+ const neg=aux==='can'?'can’t':aux+'n’t';
+ const helper=tie(k===1?'n':t===3?'e':t>=4?'m':'a',k===1?neg:aux);
+ bits=k===2?[helper,subj]:k===1||t===1||t>=3?[subj,helper]:[subj];
+ base=b;verb=t===1||(!k&&t<3)?f:b;
+ if(t!==3)bits.push(tie(t===1?'i':k===0&&t===2?'p':t===0&&k===0?'v':'b',verb));
+ bits.push(tie(part(obj),obj));if(last)bits.push(tie(part(last),last));
+ let taskVerb=(k===1?'not ':'')+b;
+ cue=[cap(s),taskVerb+(part(obj)==='d'?' '+obj:''),part(obj)!=='d'?obj:'',last].filter(Boolean).join(' / ');
+ }
+ const answer=cap(bits.map(e=>e.val).join(' '))+(k===2?'?':'.');
+ return {bits,answer,k,t,topic,cue,base,verb,single};
+}
+const perm=[0,5,7,2,8,1,6,9,4,3];
+const formMix=[1,2,0,2,1,0,1,2,0,2];
+const rounds=topics.map((title,t)=>Array.from({length:t===6?2:4},(_,j)=>{
+ const writing=t===6?j===1:j===3;
+ const tasks=(t===6?whRows:bank[t]).map((_,i)=>make(t,(t===6?whRows:bank[t])[writing?perm[i]:i],t===6?2:writing?formMix[i]:j));
+ return {title:writing?'Escribe sin piezas':t===6?'Ordena las preguntas':['Ordena las afirmativas','Ordena las negativas','Ordena las preguntas'][j],writing,t,j,tasks,id:t+'_'+j};
+}));
+const models=(t,k)=>(t===6?whSamples:samples[t]).map(r=>make(t,r,k));
+const $=s=>document.querySelector(s),app=$('#app'),modal=$('#modal');
+const paths={arrow:'M4 12h16m-7-7 7 7-7 7',back:'M20 12H4m7-7-7 7 7 7',close:'M5 5l14 14m0-14L5 19',yes:'M4 12l5 5 11-11',undo:'M8 4 2 10l6 6M2 10h13a6 6 0 0 1 0 12h-2',help:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M9 9a3 3 0 1 1 5 2l-2 2m0 3h.1',pen:'M4 16 17 3l4 4L8 20l-5 1zM14 6l4 4M4 16l4 4',book:'M12 6Q6 3 2 5v15q4-2 10 1 6-3 10-1V5q-5-2-10 1v15',bin:'M4 6h16M9 6V3h6v3m-9 0 1 15h10l1-15M10 10v7m4-7v7'};
+const icon=(k,n=20)=>'<svg width="'+n+'" height="'+n+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+paths[k]+'"/></svg>';
+$('#help').innerHTML=icon('help',22);
+const escapeText=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const storage='castle-express-a2-v2',flat=rounds.flat();
+let data={},saved=true,t=0,j=0,demo=0,form=0,run=[],pos=0,ex,idx,arr,pool,attempt,prior,done,dragId=-1;
+try{data=JSON.parse(localStorage.getItem(storage))||{}}catch{saved=false}
+data.results??={};data.draft??={};t=data.last?.[0]??0;
+const lesson=()=>rounds[t][j];
+const statusList=l=>l.tasks.map((_,n)=>data.results[l.id+'_'+n]||0);
+const amount=l=>statusList(l).filter(Boolean).length;
+const stationTotal=s=>rounds[s].reduce((z,l)=>z+amount(l),0);
+const all=()=>flat.flatMap(statusList);
+function statusBar(){
+ $('.ring').style.setProperty('--progress',all().filter(Boolean).length/2.6+'%');
+ $('#foot').textContent='Castle School · '+(saved?'Tu progreso se guarda en este navegador.':'El progreso solo estará disponible durante esta sesión.');
+}
+function save(){try{localStorage.setItem(storage,JSON.stringify(data));saved=true}catch{saved=false}statusBar()}
+function page(html){app.innerHTML=html;statusBar();app.focus({preventScroll:true});window.scrollTo(0,0)}
+function nextRound(){
+ if(data.last){const [s,r]=data.last,l=rounds[s][r];if(amount(l)<10)return l}
+ return flat.find(l=>amount(l)<10);
+}
+function home(s=t){
+ t=s;demo=0;const next=nextRound(),started=data.last!==undefined;
+ page(`<section class="hero"><div class="over">A2 Key for Schools</div><h1 lang="en">Sentence <span>Express</span></h1>
+ <p>Aprende a ordenar frases en inglés, pieza a pieza.</p><div class="flex"><button class="btn" onclick="${next?'intro('+next.t+','+next.j+')':'progress()'}">${!next?'Resultados':started?'Continuar':'Empezar'} ${icon('arrow')}</button><small>${next&&started?topics[next.t]+' · Ejercicio '+(next.j+1):'26 ejercicios · 10 frases cada uno'}</small></div>${$('#art').innerHTML}</section>
+ <div class="section row"><h2>Elige una estación</h2><span class="meta">Puedes empezar por cualquiera</span></div>
+ <div id="map" class="map" role="group" aria-label="Estaciones"></div><div class="columns" id="station"></div>`);station(t,false)
+}
+function station(s,focus=true){
+ t=s;demo=0;
+ $('#map').innerHTML=topics.map((title,i)=>`<button class="station ${i===t?'active':''} ${stationTotal(i)===rounds[i].length*10?'done':''}" aria-pressed="${i===t}" onclick="station(${i})"><span class="num">${stationTotal(i)===rounds[i].length*10?icon('yes'):i+1}</span>${title}</button>`).join('');
+ $('#station').innerHTML=`<section class="panel"><div class="over">Estación 0${t+1} · ${subjectNames[t]}</div><h2>${topics[t]}</h2>${rounds[t].map(l=>{
+ const n=amount(l),k=l.writing?3:t===6?2:l.j;
+ return `<button class="option" onclick="intro(${t},${l.j})"><span class="mark color${k}">${k===3?icon('pen'):letters[k]}</span><span>${l.j+1}. ${l.title}<small>${n===10?'Completado · Ver resultados':n?n+' de 10 frases':'10 frases'}</small></span>${icon(n===10?'yes':'arrow')}</button>`
+ }).join('')}</section><section class="panel demo" id="compare"></section>`;
+ compare(0);if(focus){$('.station.active').focus({preventScroll:true});if(window.innerWidth<=760)$('#station').scrollIntoView({block:'start'})}
+}
+function selectBtns(labels,k,fn){return '<div class="pick">'+labels.map((v,i)=>`<button class="select ${k===i?'on':''}" aria-pressed="${k===i}" onclick="${fn}(${i})">${v}</button>`).join('')+'</div>'}
+function tokens(e,labels=true){
+ return '<div class="bits">'+e.bits.map(({key,val},i)=>`<span class="piece ${key}" title="${info[key]}"><span lang="en">${i?val:cap(val)}${i===e.bits.length-1?e.answer.slice(-1):''}</span>${labels?'<small>'+role[key]+'</small>':''}</span>`).join('')+'</div>';
+}
+function compare(d){
+ demo=d;$('#compare').innerHTML=`<div class="row"><h3>${t===6?'Preguntas con Wh-':'Una idea, tres formas'}</h3>${selectBtns(['Ejemplo 1','Ejemplo 2'],d,'compare')}</div>`+(t===6?
+ `<p>La palabra que pide información va delante de la pregunta de sí o no.</p><div class="compare"><div class="sub">Pregunta de sí o no</div>${tokens(make(d===0?0:2,d===0?['Tom','live','lives','in London','']:['you','buy','bought','a book','yesterday'],2))}</div><div class="compare"><div class="sub">Pregunta ${d?'qué compraste':'dónde vive'}</div>${tokens(models(6,2)[d])}</div>`:
+ `<p>Observa qué cambia de lugar. Después practica la misma estructura con diez frases.</p>${kinds.map((name,k)=>`<div class="compare"><div class="sub">${name}</div>${tokens(models(t,k)[d],false)}</div>`).join('')}`);
+}
+function roundHeading(){return `<div class="row"><button class="back" onclick="returnToMap()">${icon('back',17)} Estaciones</button><span class="meta">${topics[t]} · Ejercicio ${j+1}</span></div>`}
+function returnToMap(){home(t);$('.section').scrollIntoView({block:'start'})}
+function explain(k){
+ form=t===6?2:k;
+ const examples=models(t,form);
+ $('#explain').innerHTML=`<div class="explain">${lesson().writing&&t!==6?selectBtns(kinds,form,'explain'):''}
+ <p>${guide[t][t===6?0:form]}</p>
+ ${examples.map((e,i)=>`<div class="sub">Ejemplo ${i+1}</div>${tokens(e)}`).join('')}
+ <div class="tip"><b>Recuerda.</b> ${tips[t]}</div></div>`
+}
+function intro(a,b,force=false){
+ t=a;j=b;const l=lesson();
+ if(amount(l)===10&&!force)return results();
+ const text=l.writing?'Ahora escribe sin piezas. Usa todas las pistas y respeta el tipo de frase indicado.':t===6?'Empieza por la palabra interrogativa.':'Fíjate en las etiquetas de los dos ejemplos.';
+ page(`<div class="wrap">${roundHeading()}<section class="panel"><div class="over">Antes de practicar · 10 frases</div><h1>${l.title}</h1>
+ <div class="desc">${text}</div><div id="explain"></div><div class="actions"><button class="link" onclick="help()">${icon('help',17)} ¿Qué es cada pieza?</button>
+ <button class="btn" onclick="start()">${amount(l)&&amount(l)<10?'Continuar':'Practicar'} ${icon('arrow')}</button></div></section></div>`);
+ explain(l.writing?l.tasks[0].k:j)
+}
+function start(replay=false){
+ const l=lesson();
+ run=l.tasks.map((_,i)=>i).filter(i=>replay||!statusList(l)[i]);if(!run.length)run=l.tasks.map((_,i)=>i);
+ pos=0;load()
+}
+const id=()=>lesson().id+'_'+idx;
+function shuffle(e){
+ const a=e.bits.map((_,i)=>i);
+ for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}
+ if(a.map(i=>e.bits[i].val).join(' ')===e.bits.map(o=>o.val).join(' '))a.reverse();
+ return a;
+}
+function load(){
+ idx=run[pos];let l=lesson();ex=l.tasks[idx];done=false;data.last=[t,j];
+ const prev=data.draft[id()];
+ arr=prev?.arr.slice()||[];pool=prev?.pool||shuffle(ex);attempt=prev?.attempt||1;prior=prev?.prior||'';save();
+ page(`<div class="wrap">${roundHeading()}<section class="panel task">
+ <div class="row"><b>Frase ${idx+1} de 10</b><span class="meta" id="tries">Intento ${attempt} de 2</span></div>
+ <div class="track">${statusList(l).map((v,n)=>'<span class="'+(n===idx?'current':v===3?'no':v?'yes':'')+'"></span>').join('')}</div>
+ <div class="row"><span class="badge color${ex.k}"><b>${letters[ex.k]}</b>${kinds[ex.k]}</span><span class="meta">${ex.topic}</span></div>
+ <h2>${l.writing?'Escribe la '+(ex.k===2?'pregunta':'frase')+' completa':ex.k===2?'Ordena la pregunta':'Ordena la frase'}</h2>
+ ${l.writing?`<p class="desc">Usa todas las pistas. Cambia la forma del verbo y añade el auxiliar o el modal si hace falta. Deja el lugar y el momento al final.</p><div class="inputcue" lang="en">${ex.cue.replaceAll(' / ',' <i>/</i> ')}</div><textarea id="write" maxlength="200" rows="2" aria-label="Respuesta en inglés" placeholder="Escribe aquí en inglés…" autocomplete="off" spellcheck="false" lang="en">${escapeText(prev?.value||'')}</textarea>`:
+ `<p class="desc">Toca las piezas en orden. Deja el lugar y el momento para el final. Para retirar una pieza, vuelve a tocarla.</p>
+ <div class="answer" id="answer" aria-label="Tu frase" ondragover="event.preventDefault()" ondrop="dropPiece(event)"></div><div class="row tools"><span class="meta">Piezas disponibles</span><div class="flex"><button id="undo" class="link" onclick="removePiece(arr.length-1)">${icon('undo',16)} Deshacer</button><button id="clear" class="link" onclick="clearPieces()">${icon('bin',16)} Vaciar</button></div></div><div class="pool" id="pool"></div>`}
+ <div id="error" class="error" role="alert"></div><div id="feed" role="status" aria-live="polite"></div>
+ <div class="actions"><button class="link" onclick="rule()">${icon('book',19)} Ver la regla</button><button id="check" class="btn" onclick="check()">${attempt===2?'Volver a comprobar':'Comprobar'} ${icon('arrow',18)}</button></div></section></div>`);
+ if(l.writing){$('#write').oninput=changed;$('#write').onkeydown=ev=>{if(ev.key==='Enter'&&!ev.isComposing){ev.preventDefault();if(!done)check()}}}
+ else draw();
+ if(attempt===2)showHint();
+}
+function value(){return lesson().writing?$('#write').value.trim():arr.map(n=>ex.bits[n].val).join(' ')}
+function remember(){
+ data.draft[id()]={arr:arr.slice(),pool,attempt,prior,value:value()};save();
+}
+function changed(){$('#error').textContent='';if(!lesson().writing)draw();remember()}
+function tile(n,inBox,p){
+ const disabled=done||!inBox&&arr.includes(n);
+ const v=ex.bits[n].val;
+ return `<button class="tile" lang="en" ${disabled?'disabled':''} draggable="${!disabled}" ondragstart="dragId=${n};event.dataTransfer.setData('text/plain','piece')" ondragend="dragId=-1" ${inBox?'ondragover="event.preventDefault();this.classList.add(\'overdrop\')" ondragleave="this.classList.remove(\'overdrop\')" ondrop="dropPiece(event,'+p+')"':''} onclick="${inBox?'removePiece('+p+')':'pick('+n+')'}">${inBox&&p===0?cap(v):v}</button>`
+}
+function draw(){
+ $('#answer').innerHTML=(arr.length?arr.map((n,p)=>tile(n,true,p)).join(''):'<span class="meta">Tu frase aparecerá aquí</span>')+'<b class="end">'+ex.answer.slice(-1)+'</b>';
+ $('#pool').innerHTML=pool.map(n=>tile(n,false,0)).join('');
+ $('#undo').disabled=$('#clear').disabled=done||!arr.length;
+}
+function dropPiece(ev,p=arr.length){ev.preventDefault();ev.stopPropagation();if(done||dragId<0||dragId>=ex.bits.length)return;
+ const old=arr.indexOf(dragId);if(old!==-1)arr.splice(old,1);
+ arr.splice(p,0,dragId);dragId=-1;changed()
+}
+function pick(n){if(done||arr.includes(n))return;arr.push(n);changed()}
+function removePiece(n){if(done||n<0)return;arr.splice(n,1);changed()}
+function clearPieces(){if(done)return;arr=[];changed()}
+function simple(v){
+ return v.toLowerCase().trim().replace(/[‘’ʼ´`]/g,"'").replace(/\s*'\s*/g,"'").replace(/[.!?]+$/,'').replace(/,/g,' ').replace(/\s+/g,' ').trim()
+}
+function norm(v){
+ return simple(v).replace(/\bcan't\b/g,'cannot').replace(/\b(was|were|is|are|could|does|do|did)n't\b/g,'$1 not')
+ .replace(/\b(she|he|it|what|where|leo|brother|dog)'s\b/g,'$1 is').replace(/\b(you|they|we|girls|parents|friends)'re\b/g,'$1 are')
+ .replace(/\bat (4|5|6|7|8|9)\b/g,(_,n)=>'at '+['four','five','six','seven','eight','nine'][n-4])
+}
+function correct(e,v){return norm(e.answer)===norm(v)}
+function hint(e,v){
+ const expected=norm(e.answer),got=norm(v);
+ const negative=e.k===1;
+ if(expected.startsWith('what ')||expected.startsWith('why ')||expected.startsWith('when ')||expected.startsWith('where ')){
+ if(!got.startsWith(e.bits[0].val+' '))return 'Empieza por la palabra que pregunta por el dato que falta. Después coloca el auxiliar, el modal o el verbo be.';
+ }
+ if(expected.includes('did ')&&!got.split(' ').includes('did'))return 'Es una acción en pasado. Recuerda el auxiliar de tres letras que empieza por d. '+(negative?'Va después del sujeto y lleva la negación.':'Colócalo delante del sujeto.');
+
+ if(e.k===2&&e.t!==6&&got.startsWith(e.bits[1].val.toLowerCase()+' '))return 'Has empezado por el sujeto. En una pregunta de sí o no, ¿qué pieza necesitas colocar delante de él?';
+ if(negative&&!/\b(not|cannot)\b/.test(got))return 'La frase es negativa. Revisa la pista «not» y colócala con el auxiliar, el modal o el verbo be.';
+ if(/\bdid (not )?/.test(expected)&&/\b(had|ate|went|saw|bought|took|found|visited|played|watched)\b/.test(got))return 'Did ya lleva el pasado. Vuelve a la forma base del verbo de la pista.';
+ if(/\bdoes\b/.test(expected)&&/\b(plays|goes|reads|has|studies|visits)\b/.test(got))return 'La tercera persona ya está marcada en does. Revisa la terminación del verbo principal.';
+ if(e.topic===topics[3]&&/\bdid\b/.test(got))return 'Con be no necesitas did. Decide si el sujeto va con was o con were.';
+ if(e.topic===topics[1]&&!/\b(are|is)\b/.test(got))return 'La acción con -ing necesita una forma de be. Piensa si el sujeto es singular o plural.';
+ if(e.topic===topics[1]&&!got.includes(e.verb))return 'Revisa la terminación -ing. Si el verbo termina en e muda, esta suele desaparecer. En swim se duplica la m.';
+ if(e.topic==='Can'&&got.includes('can not'))return 'En este ejercicio, escribe la forma negativa de can en una sola palabra o usa la contracción.';
+ if(e.topic==='Can'||e.topic==='Could')return 'Usa el modal que aparece arriba. La acción va en forma base, sin to y sin -s.'+(e.k===2?' El modal va antes del sujeto.':' El modal va después del sujeto.');
+ if(e.t===0&&!e.k&&e.single&&!got.split(' ').includes(e.verb))return 'Sustituye el sujeto por he o she. Revisa la tercera persona del verbo y conserva todos los complementos.';
+ if(e.t===2&&!e.k&&!got.split(' ').includes(e.verb))return 'La acción se sitúa en el pasado. Comprueba si el verbo es irregular. La expresión de tiempo va al final.';
+ let n=0;while(n<expected.split(' ').length&&expected.split(' ')[n]===got.split(' ')[n])n++;
+ return (n?'Revisa la palabra que ocupa el lugar '+(n+1)+'. ':'Revisa el comienzo de la frase. ')+tips[e.t];
+}
+function showHint(){
+ let advice;
+ if(lesson().writing)advice=hint(ex,prior);
+ else{
+ const wrong=arr.findIndex((a,k)=>ex.bits[a].val!==ex.bits[k].val);
+ if(wrong!==-1&&simple(value())===simple(prior)){
+ $('#answer').children[wrong].classList.add('mis');
+ const r=ex.bits[wrong].key;
+ const cues={s:'Busca la persona o cosa de la que se habla.',a:'Aquí necesitas el auxiliar. Fíjate en el tiempo y en el sujeto.',v:'Ahora va la acción. El complemento va después.',p:'Coloca aquí la acción en pasado.',b:'Aquí corresponde la acción en su forma base.',i:'Aquí va el verbo que termina en -ing.',e:'Busca la forma del verbo be en pasado.',m:'Aquí va el modal que expresa la habilidad.',n:'Coloca en este lugar la pieza que indica «no».',w:'Busca la palabra que pide información.',t:'Aquí debes indicar cuándo ocurrió.',l:'Aquí debes indicar el lugar.',d:'Busca la pieza que indica qué o cómo.'};
+ advice='Revisa la posición '+(wrong+1)+'. '+cues[r];
+ }else advice='Recuerda el orden de las piezas. '+tips[t]
+ }
+ $('#feed').innerHTML=`<div class="feedback"><strong>Prueba otra vez</strong><p>${advice}</p></div>`
+}
+function reasoning(e){
+ const s=e.bits.find(o=>o.key==='s').val;
+ if(e.t===6)return 'Primero va '+cap(e.bits[0].val)+'. Después colocamos '+e.bits[1].val+' delante de '+s+'.'+(e.bits[1].val==='did'?' La acción vuelve a la forma base.':'');
+ if(t===3)return 'El sujeto «'+s+'» lleva '+(e.single?'was':'were')+'. '+['Va detrás del sujeto.','Para negar, añadimos not al verbo be.','En la pregunta, be pasa delante del sujeto.'][e.k];
+ if(t===1)return 'Con «'+s+'» usamos '+(e.single?'is':'are')+'. '+(e.k===2?'Va delante del sujeto. ':'')+'La acción mantiene la terminación -ing.';
+ if(t>=4)return (t===4?'Can':'Could')+(e.k===2?' pasa delante del sujeto. ':' va después del sujeto. ')+'La acción se escribe sin to y sin -s.';
+ if(t===2)return e.k===0?'El pasado de '+e.base+' es '+e.verb+'. Va detrás del sujeto.':'Did ya marca el pasado. Por eso usamos '+e.base+' en forma base.';
+ return e.k===0?(e.single?'Con la tercera persona del singular usamos '+e.verb+'.':'Con «'+s+'» el verbo mantiene su forma base.'):'Con «'+s+'» usamos '+(e.single?'does':'do')+'. Después, '+e.base+' se mantiene en forma base.'
+}
+function check(){
+ if(done)return;
+ const l=lesson(),v=value(),error=$('#error');
+ if(!simple(v)||(!l.writing&&arr.length<ex.bits.length)){error.textContent=l.writing?'Escribe una frase para comprobarla.':'Usa todas las piezas antes de comprobar.';return}
+ if(attempt===2&&simple(v)===simple(prior)){error.textContent='Cambia tu respuesta antes de comprobar. Conservas tu segundo intento.';return}
+ error.textContent='';
+ const ok=correct(ex,v);
+ if(!ok&&attempt===1){
+ attempt=2;prior=v;remember();$('#tries').textContent='Intento 2 de 2';$('#check').innerHTML='Volver a comprobar '+icon('arrow',18);showHint();$('#check').scrollIntoView({block:'nearest'});return;
+ }
+ done=true;data.results[id()]=ok?attempt:3;delete data.draft[id()];save();
+ if(l.writing)$('#write').readOnly=true;else draw();
+ const punctuation=l.writing&&ok&&(!/^[A-Z]/.test(v)||!v.endsWith(ex.answer.slice(-1)))?'<p>Revisa también la mayúscula y el signo final del modelo.</p>':'';
+ $('#feed').innerHTML=`<div class="feedback ${ok?'ok':''}"><strong>${ok?attempt===1?'¡Muy bien!':'¡Lo has conseguido!':'Fíjate en el orden correcto'}</strong><p class="model" lang="en">${ex.answer}</p><p>${reasoning(ex)}</p>${punctuation}</div>`;
+ $('#tries').textContent=ok?'Correcto':'Para repasar';$('.track .current').className=ok?'yes':'no';
+ const b=$('#check');b.innerHTML=(pos+1===run.length?'Ver resultados':'Siguiente')+' '+icon('arrow',18);b.onclick=advance;b.focus({preventScroll:true});b.scrollIntoView({block:'nearest'});
+}
+function advance(){if(!done)return;pos++;if(pos===run.length)results();else load()}
+function numbers(values){return '<div class="numbers">'+['A la primera','Con pista','Para repasar'].map((s,i)=>`<div><b>${values.filter(v=>v===i+1).length}</b>${s}</div>`).join('')+'</div>'}
+function results(){
+ const l=lesson(),values=statusList(l),n=values.filter(x=>x===1||x===2).length,next=flat[flat.indexOf(l)+1];
+ page(`<div class="wrap">${roundHeading()}<section class="panel"><div class="over">Ejercicio completado</div><h1>${l.title}</h1>
+ <p class="desc">Has acertado ${n} de 10 frases. ${n===10?'¡Muy buen trabajo!':'Lee los modelos y vuelve a practicar cuando quieras.'}</p>${numbers(values)}
+ <details ${n<10?'open':''}><summary>Revisar las 10 frases</summary>${l.tasks.map((e,i)=>`<div class="compare"><div class="sub">${i+1} · ${['A la primera','Con pista','Para repasar'][values[i]-1]}</div>${tokens(e,false)}</div>`).join('')}</details>
+ <div class="actions"><button class="btn secondary" onclick="start(true)">Repetir las 10 frases</button><button class="btn" onclick="${next?'intro('+next.t+','+next.j+')':'progress()'}">${next?next.t===t?'Siguiente ejercicio':'Siguiente estación':'Ver mi progreso'} ${icon('arrow')}</button></div><p class="small">Al repetir, se guarda el último resultado de cada frase.</p></section></div>`)
+}
+function progress(){
+ const values=all(),n=values.filter(Boolean).length;
+ page(`<div class="wrap"><div class="row"><button class="back" onclick="home()">${icon('back',17)} Inicio</button></div><section class="panel"><div class="over">Sentence Express · A2</div><h1>Mi progreso</h1>
+ <p class="desc">${flat.filter(l=>amount(l)===10).length} de 26 ejercicios completos · ${n} de 260 frases</p>${numbers(values)}
+ ${topics.map((title,s)=>`<div class="line"><button onclick="t=${s};returnToMap()">${s+1}. ${title}</button><span>${stationTotal(s)} de ${rounds[s].length*10} frases</span></div>`).join('')}
+ <p class="small">Cada frase cuenta una vez. Si vuelves a hacerla, se guarda el último resultado.</p><div class="actions"><button class="link danger" onclick="resetAsk()">Borrar progreso</button><button class="btn" onclick="home()">Ir al inicio</button></div></section></div>`)
+}
+function popup(title,body){modal.innerHTML='<div class="row"><h2>'+title+'</h2><button class="x" aria-label="Cerrar" onclick="modal.close()">'+icon('close')+'</button></div>'+body;modal.showModal();modal.scrollTop=0}
+function rule(){popup('Cómo se forma la frase','<div id="explain"></div>');explain(ex.k)}
+function help(){popup('Cómo ordenar una frase',`<p>En cada una de las seis primeras estaciones trabajarás diez ideas distintas. Repetirás las diez en cada ronda. Primero afirma, después niega y luego pregunta. Al final, prueba a escribir sin piezas.</p>
+ <ol><li><b>Sujeto.</b> Indica de quién o de qué hablamos. Puede ser una palabra, como <i>she</i>, o varias, como <i>my best friend</i>.</li>
+ <li><b>Verbo principal.</b> Indica la acción. La forma base es la que encuentras en el diccionario, como <i>play</i>.</li>
+ <li><b>Auxiliar.</b> Es un verbo que ayuda a formar la frase. En <i>Did she play?</i>, el auxiliar <i>did</i> nos dice que hablamos del pasado. <i>Can</i> y <i>could</i> son verbos modales. Aquí expresan habilidades.</li>
+ <li><b>Complementos.</b> Añaden detalles. En esta práctica indica primero qué, después dónde y por último cuándo. En inglés también puedes encontrar el tiempo al principio.</li></ol>
+ <p>En <i>They play tennis at school on Fridays</i>, identifica quiénes, qué hacen, a qué juegan, dónde y cuándo.</p>
+ ${tokens({answer:'.',bits:[tie('s','they'),tie('v','play'),tie('d','tennis'),tie('l','at school'),tie('t','on Fridays')]})}
+ <p>Para ordenar, toca las piezas o arrástralas con el ratón. Si fallas, lee la pista y prueba una vez más. En la escritura, usa las palabras indicadas. Puedes usar contracciones o formas largas.</p>`)}
+function resetAsk(){popup('¿Borrar todo el progreso?','<p>Se borrarán las respuestas y resultados de esta web en este navegador. No se pueden recuperar.</p><div class="actions"><button class="btn secondary" onclick="modal.close()">Cancelar</button><button class="btn" onclick="resetAll()">Sí, borrar</button></div>')}
+function resetAll(){data={results:{},draft:{}};save();modal.close();home(0)}
+home();
+</script></body></html>
